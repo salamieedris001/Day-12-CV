@@ -112,3 +112,21 @@ nav a {
     --light-background: #f4f7fb;
     --white: #ffffff;
 }
+/*back to top styling*/
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #243447;
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    z-index: 200;
+}
